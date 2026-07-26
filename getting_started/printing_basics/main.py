@@ -1,2 +1,1 @@
-print("Welcome to the Grocery")
-print("Store")
+print("Welcome to the Grocery Store")
